@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+fork_policy_report.md
+fork_policy_report_license_diff.md
+twitter_bookmarks/
